@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PALMERS GROUP | Printing, Scanning, Binding, Research, Editing & Graphic Design</title>
+  <meta name="description" content="PALMERS GROUP - Premier organization for high-speed printing, scanning, laminating, bookbinding, academic research, proofreading & editing, graphic designing, and wholesale stationery supplies.">
+  <link rel="icon" type="image/png" href="logo.png">
+  
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Sticky Main Navigation -->
+  <nav class="navbar navbar-expand-xl palmers-navbar py-3" id="navbar">
+    <div class="container">
+      <a href="#home" class="navbar-brand-wrap" aria-label="PALMERS GROUP Home">
+        <img src="logo.png" alt="PALMERS GROUP logo" class="brand-logo">
+        <div>
+          <span>PALMERS GROUP</span>
+          <span class="brand-sub">Print, Design & Stationery Hub</span>
+        </div>
+      </a>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#palmersNavMenu" aria-controls="palmersNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="palmersNavMenu">
+        <ul class="navbar-nav palmers-nav-links ms-auto align-items-xl-center gap-2 mb-2 mb-xl-0">
+          <li class="nav-item"><a href="#home" class="nav-link-custom"><i class="bi bi-house-door-fill" aria-hidden="true"></i><span>Home</span></a></li>
+          <li class="nav-item"><a href="#leadership" class="nav-link-custom"><i class="bi bi-people-fill" aria-hidden="true"></i><span>Leadership Team</span></a></li>
+          <li class="nav-item"><a href="#services" class="nav-link-custom"><i class="bi bi-grid-fill" aria-hidden="true"></i><span>Services</span></a></li>
+          <li class="nav-item"><a href="#catalog" class="nav-link-custom"><i class="bi bi-bag-fill" aria-hidden="true"></i><span>Packages &amp; Supplies</span></a></li>
+          <li class="nav-item"><a href="#research" class="nav-link-custom"><i class="bi bi-pencil-square" aria-hidden="true"></i><span>Research &amp; Editing</span></a></li>
+          <li class="nav-item"><a href="#faq" class="nav-link-custom"><i class="bi bi-question-circle-fill" aria-hidden="true"></i><span>FAQ</span></a></li>
+          
+          <!-- RFQ Cart Trigger -->
+          <li class="nav-item nav-action-item ms-lg-2 mt-2 mt-lg-0">
+            <button class="btn btn-outline-primary btn-sm position-relative btn-open-rfq rounded-pill px-3 py-2 fw-bold" aria-label="Open Quote Request List">
+              <i class="bi bi-cart3 me-1"></i> RFQ Cart
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="rfq-counter" style="display: none;">0</span>
+            </button>
+          </li>
+          
+          <li class="nav-item nav-action-item ms-lg-2 mt-2 mt-lg-0">
+            <a href="#contact" class="btn-palmers btn-palmers-primary btn-sm rounded-pill px-3 py-2">
+              <i class="bi bi-envelope-fill me-1"></i> Email Admin
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero / Home Section with Admin Information Card -->
+    <section class="hero-wrapper" id="home">
+      <div class="hero-bg-glow"></div>
+      <div class="container position-relative z-2">
+        <div class="row align-items-center g-5">
+          
+          <!-- Hero Main Content (Left) -->
+          <div class="col-lg-6">
+            <div class="hero-badge-pill">
+              <i class="bi bi-printer-fill text-warning me-1"></i>
+              Printing, Copying & Document Services
+            </div>
+            <h1 class="hero-main-title">
+              Complete Printing, Binding, Design & <span>Research Hub</span>
+            </h1>
+            <p class="hero-main-desc">
+              <strong>PALMERS GROUP</strong> provides dependable printing, copying, scanning, lamination, binding, and editing services. Clear prices in Ugandan shillings help you plan your next job with confidence.
+            </p>
+
+            <!-- Feature Tags -->
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 px-3 py-2 text-white fw-normal rounded-pill">
+                <i class="bi bi-printer me-1 text-info"></i> Digital Printing
+              </span>
+              <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 px-3 py-2 text-white fw-normal rounded-pill">
+                <i class="bi bi-upc-scan me-1 text-info"></i> OCR Scanning
+              </span>
+              <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 px-3 py-2 text-white fw-normal rounded-pill">
+                <i class="bi bi-layers me-1 text-info"></i> Laminating
+              </span>
+              <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 px-3 py-2 text-white fw-normal rounded-pill">
+                <i class="bi bi-journal-bookmark me-1 text-info"></i> Thesis Binding
+              </span>
+              <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 px-3 py-2 text-white fw-normal rounded-pill">
+                <i class="bi bi-palette me-1 text-info"></i> Graphic Design
+              </span>
+              <span class="badge bg-white bg-opacity-10 border border-white border-opacity-25 px-3 py-2 text-white fw-normal rounded-pill">
+                <i class="bi bi-search me-1 text-info"></i> Academic Research
+              </span>
+            </div>
+
+            <!-- Hero Action Buttons -->
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <a href="#services" class="btn-palmers btn-palmers-primary">
+                <i class="bi bi-grid-fill"></i> Explore Services
+              </a>
+              <a href="#quick-calc" class="btn-palmers btn-palmers-white">
+                <i class="bi bi-calculator"></i> Price Estimator
+              </a>
+              <a href="#contact" class="btn-palmers btn-palmers-outline">
+                <i class="bi bi-envelope"></i> Message Admin
+              </a>
+            </div>
+          </div>
+
+          <!-- Admin Command Card on Home Section (Right) -->
+          <div class="col-lg-6" id="admin-home-panel">
+            <!-- Dynamically populated from js/app.js with Admin Information -->
+          </div>
+
+        </div>
+
+        <section class="home-showcase" aria-labelledby="home-showcase-title">
+          <div class="showcase-heading">
+            <div>
+              <span class="showcase-eyebrow"><i class="bi bi-stars" aria-hidden="true"></i> Made for work that stands out</span>
+              <h2 id="home-showcase-title">Print. Protect. Present.</h2>
+              <p>Take a closer look at our printing, lamination, and graphic design work.</p>
+            </div>
+            <span class="showcase-counter" aria-hidden="true"><i class="bi bi-camera-reels"></i> PALMERS IN FOCUS</span>
+          </div>
+
+          <div class="showcase-carousel" data-home-showcase aria-roledescription="carousel" aria-label="Printing, lamination, and graphic design showcase">
+            <div class="showcase-viewport">
+              <article class="showcase-slide is-active" data-showcase-slide role="group" aria-roledescription="slide" aria-label="1 of 3: Professional printing">
+                <img class="showcase-image" src="PRINTER%202.png" alt="PALMERS GROUP printer ready for high-quality document production">
+                <img class="showcase-reflection" src="PRINTER%202.png" alt="" aria-hidden="true">
+                <div class="showcase-shade"></div>
+                <div class="showcase-caption">
+                  <span class="showcase-label"><i class="bi bi-printer-fill" aria-hidden="true"></i> Precision printing</span>
+                  <h3>Every page, beautifully produced.</h3>
+                  <p>Professional print quality for everyday documents and important projects.</p>
+                </div>
+              </article>
+              <article class="showcase-slide" data-showcase-slide role="group" aria-roledescription="slide" aria-label="2 of 3: Lamination and document finishing" aria-hidden="true">
+                <img class="showcase-image" src="Laminator.png" alt="PALMERS GROUP laminator for protecting important documents">
+                <img class="showcase-reflection" src="Laminator.png" alt="" aria-hidden="true">
+                <div class="showcase-shade"></div>
+                <div class="showcase-caption">
+                  <span class="showcase-label"><i class="bi bi-layers-fill" aria-hidden="true"></i> Lamination &amp; finishing</span>
+                  <h3>Protect the work you’re proud of.</h3>
+                  <p>Give certificates, signs, and important documents a clean, durable finish.</p>
+                </div>
+              </article>
+              <article class="showcase-slide" data-showcase-slide role="group" aria-roledescription="slide" aria-label="3 of 3: Graphic design" aria-hidden="true">
+                <img class="showcase-image" src="PHOTOS%20FROM%20GRAPHICS.png" alt="Graphic design work created by PALMERS GROUP">
+                <img class="showcase-reflection" src="PHOTOS%20FROM%20GRAPHICS.png" alt="" aria-hidden="true">
+                <div class="showcase-shade"></div>
+                <div class="showcase-caption">
+                  <span class="showcase-label"><i class="bi bi-palette-fill" aria-hidden="true"></i> Graphic design</span>
+                  <h3>Bring your ideas to life.</h3>
+                  <p>Creative design and print-ready artwork for your brand and projects.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="showcase-controls">
+              <div class="showcase-dots" role="group" aria-label="Choose a showcase slide">
+                <button class="showcase-dot is-active" type="button" data-showcase-goto="0" aria-label="Show slide 1: Professional printing" aria-current="true"></button>
+                <button class="showcase-dot" type="button" data-showcase-goto="1" aria-label="Show slide 2: Lamination and document finishing"></button>
+                <button class="showcase-dot" type="button" data-showcase-goto="2" aria-label="Show slide 3: Graphic design"></button>
+              </div>
+              <div class="showcase-actions">
+                <button class="showcase-control" type="button" data-showcase-previous aria-label="Previous slide"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+                <button class="showcase-control" type="button" data-showcase-next aria-label="Next slide"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+                <button class="showcase-control showcase-toggle" type="button" data-showcase-toggle aria-label="Pause slideshow" aria-pressed="false"><i class="bi bi-pause-fill" aria-hidden="true"></i><span>Pause</span></button>
+              </div>
+            </div>
+            <p class="visually-hidden" data-showcase-status aria-live="polite">Slide 1 of 3: Professional printing</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Quick Price Calculator / Estimator Banner -->
+    <section class="quick-calc-section" id="quick-calc">
+      <div class="container">
+        <div class="calc-glass-box">
+          <div class="row align-items-center g-3">
+            <div class="col-lg-4">
+              <h4 class="fw-bold text-dark mb-1 d-flex align-items-center gap-2">
+                <i class="bi bi-calculator-fill text-primary"></i> Quick Cost Estimator
+              </h4>
+              <p class="text-muted small mb-0">Choose a service and quantity for an instant estimate in Ugandan shillings (UGX).</p>
+            </div>
+            
+            <div class="col-lg-3">
+              <label class="form-label small fw-bold text-secondary mb-1">Service Required</label>
+              <select id="calc-service-type" class="form-select form-select-sm shadow-none">
+              </select>
+            </div>
+
+            <div class="col-lg-2">
+              <label class="form-label small fw-bold text-secondary mb-1">Quantity / Pages</label>
+              <input type="number" id="calc-pages" class="form-control form-control-sm shadow-none" value="50" min="1">
+            </div>
+
+            <div class="col-lg-3 text-lg-end">
+              <button class="btn btn-primary btn-sm fw-bold w-100 mb-1" id="btn-calc-estimate">
+                <i class="bi bi-arrow-repeat me-1"></i> Calculate
+              </button>
+              <div id="calc-result-display" class="small mt-1">
+                <span class="fs-6 fw-bold text-success">Est: UGX 5,000</span> <span class="text-muted small">(50 printing pages)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="price-list-section" aria-labelledby="price-list-heading">
+      <div class="container">
+        <div class="section-header mb-4">
+          <span class="section-tag green">Straightforward Pricing</span>
+          <h2 class="section-title" id="price-list-heading">Printing & Document Service Prices</h2>
+          <p class="section-subtitle">All prices are in Ugandan shillings (UGX).</p>
+        </div>
+        <div class="row g-3" id="service-prices-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Core Services Section with Photos & Badges -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">All-In-One Production Hub</span>
+          <h2 class="section-title">Comprehensive Business & Academic Services</h2>
+          <p class="section-subtitle">
+            Engineered with modern equipment and expert personnel for flawless quality, rapid delivery, and complete institutional dependability.
+          </p>
+        </div>
+
+        <div class="row g-4" id="services-grid">
+          <!-- Dynamically populated from JS with images and feature lists -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Management Team Section (CEO, MANAGERS, TREASURER) -->
+    <section class="leadership-section" id="leadership">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag purple">Management & Governance</span>
+          <h2 class="section-title">Meet PALMERS GROUP Executive Leadership</h2>
+          <p class="section-subtitle">
+            Our governing directors, operational administrators, treasury officers, and department heads maintain our gold standard of customer satisfaction and corporate excellence.
+          </p>
+        </div>
+
+        <div class="row g-4" id="team-grid">
+          <!-- Dynamically populated with CEO, Managers, Treasurer from JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Research & Editing Deep-Dive Banner -->
+    <section class="py-5" id="research" style="background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%); color: #ffffff;">
+      <div class="container py-4">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <span class="badge bg-white bg-opacity-20 border border-white border-opacity-25 px-3 py-2 text-white mb-3">
+              <i class="bi bi-mortarboard-fill text-warning me-1"></i> Academic Research & Editorial Desk
+            </span>
+            <h2 class="display-6 fw-bold mb-3">Scholarly Research, Proofreading & Thesis Publishing</h2>
+            <p class="text-white-50 fs-5 mb-4">
+              Guided by Prof. Kenneth Mensah, our editorial and research division provides academic proofreading, literature synthesis, citation audits (APA, Harvard, Chicago, IEEE), plagiarism screening, and final hardback thesis presentation.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <span class="badge bg-dark bg-opacity-50 px-3 py-2 border"><i class="bi bi-check2 text-info me-1"></i> Grammar & Syntax Polish</span>
+              <span class="badge bg-dark bg-opacity-50 px-3 py-2 border"><i class="bi bi-check2 text-info me-1"></i> Thesis Formatting Guidelines</span>
+              <span class="badge bg-dark bg-opacity-50 px-3 py-2 border"><i class="bi bi-check2 text-info me-1"></i> Citation Conformance</span>
+              <span class="badge bg-dark bg-opacity-50 px-3 py-2 border"><i class="bi bi-check2 text-info me-1"></i> Plagiarism Screening</span>
+              <span class="badge bg-dark bg-opacity-50 px-3 py-2 border"><i class="bi bi-check2 text-info me-1"></i> Gold Foil Hardcover Binding</span>
+            </div>
+
+            <a href="#contact" class="btn btn-light fw-bold px-4 py-2" onclick="bookService('Academic Research & Editorial Manager')">
+              <i class="bi bi-file-earmark-text me-1"></i> Submit Manuscript for Review &rarr;
+            </a>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card bg-white bg-opacity-10 border border-white border-opacity-25 rounded-4 p-4 text-white">
+              <h4 class="fw-bold mb-3 d-flex align-items-center gap-2">
+                <i class="bi bi-person-lines-fill text-info"></i> Direct Editorial Contact
+              </h4>
+              <p class="small text-white-50 mb-3">
+                Email your research proposal, draft chapters, or thesis guidelines directly to our academic research desk for an immediate turnaround estimate.
+              </p>
+              <div class="p-3 bg-dark bg-opacity-50 rounded-3 border mb-3">
+                <div class="small text-info fw-bold mb-1">Academic Research Desk Email:</div>
+                <a href="mailto:research@palmersgroup.com" class="text-white fw-bold text-decoration-underline">research@palmersgroup.com</a>
+              </div>
+              <a href="#contact" class="btn btn-primary w-100 fw-bold">
+                <i class="bi bi-send me-1"></i> Request Research Consultation
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Packages & Stationery Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag green">Packages & Supplies</span>
+          <h2 class="section-title">Ready-to-Order Service Bundles & Stationery</h2>
+          <p class="section-subtitle">
+            Order thesis binding packages, brand identity design kits, A4 copier paper reams, and premium executive stationery directly online.
+          </p>
+        </div>
+
+        <!-- Filter and Search Toolbar -->
+        <div class="card p-3 mb-5 border-0 shadow-sm">
+          <div class="row g-3 align-items-center justify-content-between">
+            <div class="col-lg-8">
+              <div class="d-flex flex-wrap gap-2">
+                <button class="filter-btn-custom active" data-category="all">All Items</button>
+                <button class="filter-btn-custom" data-category="academic-service">Academic & Binding</button>
+                <button class="filter-btn-custom" data-category="design-service">Graphic Design</button>
+                <button class="filter-btn-custom" data-category="research-service">Research & Editorial</button>
+                <button class="filter-btn-custom" data-category="stationery">Stationery Supplies</button>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="input-group">
+                <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-muted"></i></span>
+                <input type="text" id="catalog-search-input" class="form-control border-start-0 shadow-none" placeholder="Search services, packages, SKU...">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catalog Product Grid -->
+        <div class="row g-4" id="catalog-grid">
+          <!-- Dynamically populated from JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="py-5 bg-white border-top border-bottom" id="testimonials">
+      <div class="container py-4">
+        <div class="section-header">
+          <span class="section-tag">Client Reviews</span>
+          <h2 class="section-title">Endorsed by Scholars & Enterprises</h2>
+          <p class="section-subtitle">
+            See how educational networks, law firms, and corporations trust PALMERS GROUP for daily operational support.
+          </p>
+        </div>
+
+        <div class="row g-4" id="testimonials-grid">
+          <!-- Dynamically populated from JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="py-5 bg-light" id="faq">
+      <div class="container py-4" style="max-width: 860px;">
+        <div class="section-header">
+          <span class="section-tag">Answers to Inquiries</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Clear guidelines on turnaround deadlines, thesis requirements, credit accounts, and file uploads.
+          </p>
+        </div>
+
+        <div class="accordion" id="faq-accordion-container">
+          <!-- Dynamically populated from JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Direct Email Section with Admin Directory -->
+    <section class="py-5 bg-white border-top" id="contact">
+      <div class="container py-4">
+        <div class="row g-5">
+          
+          <!-- Contact Directory Panel (Left) -->
+          <div class="col-lg-5">
+            <div class="p-4 p-md-5 rounded-4 text-white h-100 d-flex flex-column justify-content-between" style="background: linear-gradient(135deg, #071324 0%, #0b1f3a 100%);">
+              <div>
+                <span class="badge bg-white bg-opacity-10 border text-info px-3 py-2 mb-3">
+                  <i class="bi bi-shield-lock-fill me-1"></i> Executive Direct Directory
+                </span>
+                <h3 class="fw-bold mb-3">PALMERS GROUP Administration</h3>
+                <p class="text-white-50 small mb-4">
+                  Connect directly with our administration desk, treasury officer, and operations directors for institutional accounts, tenders, or immediate print queues.
+                </p>
+
+                <div class="d-flex flex-column gap-3 mb-4">
+                  <!-- CEO -->
+                  <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+                    <div class="small text-info fw-bold text-uppercase">Office of the CEO & Partnerships</div>
+                    <div class="d-flex flex-wrap gap-3 mt-1 small">
+                      <a href="eliaman@gmail.com" class="text-white text-decoration-underline"><i class="bi bi-envelope me-1"></i> ceo@palmersgroup.com</a>
+                      <a href="tel:+18005558921" class="text-white"><i class="bi bi-telephone me-1"></i> Ext: 8921</a>
+                    </div>
+                  </div>
+
+                  <!-- Operations -->
+                  <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+                    <div class="small text-info fw-bold text-uppercase">Operations & Print Floor Admin</div>
+                    <div class="d-flex flex-wrap gap-3 mt-1 small">
+                      <a href="mailto:c.alvinmax@gmail.com" class="text-white text-decoration-underline"><i class="bi bi-envelope me-1"></i> c.montgomery@palmersgroup.com</a>
+                      <a href="tel:+256 753032559" class="text-white"><i class="bi bi-telephone me-1"></i> Ext: 8922</a>
+                    </div>
+                  </div>
+
+                  <!-- Treasurer -->
+                  <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+                    <div class="small text-info fw-bold text-uppercase">Company Treasurer & Institutional Credit</div>
+                    <div class="d-flex flex-wrap gap-3 mt-1 small">
+                      <a href="mailto:treasurer@palmersgroup.com" class="text-white text-decoration-underline"><i class="bi bi-envelope me-1"></i> treasurer@palmersgroup.com</a>
+                      <a href="tel:+18005558923" class="text-white"><i class="bi bi-telephone me-1"></i> Ext: 8923</a>
+                    </div>
+                  </div>
+
+                  <!-- General Admin Hotline -->
+                  <div class="p-3 rounded-3 bg-white bg-opacity-10 border border-white border-opacity-10">
+                    <div class="small text-info fw-bold text-uppercase">General Admin Desk & Inquiries</div>
+                    <div class="d-flex flex-wrap gap-3 mt-1 small">
+                      <a href="mailto:admin@palmersgroup.com" class="text-white text-decoration-underline"><i class="bi bi-envelope me-1"></i> admin@palmersgroup.com</a>
+                      <a href="tel:+18005558920" class="text-white"><i class="bi bi-telephone me-1"></i> +1 (800) 555-8920</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-3 border-top border-white border-opacity-10 small text-white-50">
+                <i class="bi bi-geo-alt me-1 text-info"></i> Palmers Executive,container<br>
+                <i class="bi bi-clock me-1 text-info"></i> Mon – Sat: 7:30 AM – 7:30 PM EST
+              </div>
+            </div>
+          </div>
+
+          <!-- Email Inquiry Form (Right) -->
+          <div class="col-lg-7">
+            <div class="card p-4 p-md-5 border rounded-4 shadow-sm h-100">
+              <h3 class="fw-bold text-dark mb-1">Send Email to Palmers Group Admin</h3>
+              <p class="text-muted small mb-4">Fill out your project specifications to dispatch an inquiry directly to our administration desk.</p>
+
+              <form id="corporate-quote-form">
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="contact-name" class="form-label small fw-bold text-secondary">Full Name *</label>
+                    <input type="text" id="contact-name" class="form-control shadow-none" placeholder="e.g. Robert Lawson" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contact-org" class="form-label small fw-bold text-secondary">Organization / University</label>
+                    <input type="text" id="contact-org" class="form-control shadow-none" placeholder="e.g. State College / Law Firm">
+                  </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="contact-email" class="form-label small fw-bold text-secondary">Email Address *</label>
+                    <input type="email" id="contact-email" class="form-control shadow-none" placeholder="r.lawson@example.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contact-phone" class="form-label small fw-bold text-secondary">Phone / WhatsApp *</label>
+                    <input type="tel" id="contact-phone" class="form-control shadow-none" placeholder="+1 (555) 000-0000" required>
+                  </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="contact-service" class="form-label small fw-bold text-secondary">Select Primary Service *</label>
+                    <select id="contact-service" class="form-select shadow-none" required>
+                      <option value="High-Speed Commercial Printing">High-Speed Commercial Printing</option>
+                      <option value="Document Scanning & Archiving">Document Scanning & Archiving</option>
+                      <option value="Heavy-Duty Laminating">Heavy-Duty Laminating</option>
+                      <option value="Bookbinding (Hardcover Thesis / Spiral)">Bookbinding (Hardcover Thesis / Spiral)</option>
+                      <option value="Academic & Business Research Support">Academic & Business Research Support</option>
+                      <option value="Professional Editing & Proofreading">Professional Editing & Proofreading</option>
+                      <option value="Graphic Design & Branding">Graphic Design & Branding</option>
+                      <option value="Wholesale Stationery Supplies">Wholesale Stationery Supplies</option>
+                      <option value="Combined Print & Stationery Package">Combined Print & Stationery Package</option>
+                      <option value="Direct Inquiry for CEO / Treasurer">Direct Inquiry for CEO / Treasurer</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contact-urgency" class="form-label small fw-bold text-secondary">Turnaround Urgency</label>
+                    <select id="contact-urgency" class="form-select shadow-none">
+                      <option value="Standard (2-3 Business Days)">Standard (2-3 Business Days)</option>
+                      <option value="Express Same-Day / 24 Hours">Express Same-Day / 24 Hours</option>
+                      <option value="Immediate Rush (Within 3 Hours)">Immediate Rush (Within 3 Hours)</option>
+                      <option value="Long-Term Monthly Contract">Long-Term Monthly Contract</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="contact-message" class="form-label small fw-bold text-secondary">Project Details & Requirements *</label>
+                  <textarea id="contact-message" class="form-control shadow-none" rows="4" placeholder="Specify number of pages, color or B&W, paper GSM, binding style, word count, or custom debossing details..." required></textarea>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label small fw-bold text-secondary">Attach Document (PDF, Word, AI, ZIP - Optional)</label>
+                  <div class="p-3 border rounded-3 bg-light text-center cursor-pointer" onclick="document.getElementById('mock-file-input').click()" style="cursor: pointer;">
+                    <i class="bi bi-cloud-arrow-up-fill text-primary fs-3"></i>
+                    <div class="small fw-bold text-dark mt-1" id="file-upload-label">Click here to attach document file</div>
+                    <small class="text-muted">PDF, DOCX, ZIP, PNG up to 100MB (or email to print@palmersgroup.com)</small>
+                    <input type="file" id="mock-file-input" style="display: none;" onchange="document.getElementById('file-upload-label').textContent = 'Attached: ' + (this.files[0] ? this.files[0].name : '')">
+                  </div>
+                </div>
+
+                <button type="submit" class="btn-palmers btn-palmers-primary w-100 py-3">
+                  <i class="bi bi-send-fill me-1"></i> Send Email to PALMERS GROUP Admin
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">
+            <h3>PALMERS GROUP</h3>
+            <p>
+              Your comprehensive partner for high-speed printing, document scanning, thermal laminating, professional hardcover thesis binding, academic research, certified editing, graphic designing, and wholesale stationery supplies.
+            </p>
+            <div class="small text-muted">
+              ISO 9001:2015 &bull; FSC Certified &bull; Accredited Institutional Vendor
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4">
+          <h5 class="text-white fw-bold mb-3 fs-6">Core Services</h5>
+          <ul class="footer-links">
+            <li><a href="#services">Color & B&W Printing</a></li>
+            <li><a href="#services">Bulk Document Scanning</a></li>
+            <li><a href="#services">Heavy-Duty Laminating</a></li>
+            <li><a href="#services">Hardcover Thesis Binding</a></li>
+            <li><a href="#services">Academic Research</a></li>
+            <li><a href="#services">Proofreading & Editing</a></li>
+            <li><a href="#services">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-4">
+          <h5 class="text-white fw-bold mb-3 fs-6">Admin & Leadership</h5>
+          <ul class="footer-links">
+            <li><a href="mailto:ceo@palmersgroup.com">Executive Head Eliaman Mghweno</a></li>
+            <li><a href="mailto:admin@palmersgroup.com">Operations Admin Rashid Abdul</a></li>
+            <li><a href="mailto:treasurer@palmersgroup.com">Company Treasurer Cythia Kichwa</a></li>
+            <li><a href="mailto:design@palmersgroup.com">Design Galaxygraph</a></li>
+            <li><a href="mailto:research@palmersgroup.com">Research patrick muthomi</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-4">
+          <h5 class="text-white fw-bold mb-3 fs-6">Admin Contact</h5>
+          <p class="small text-muted mb-2">Palmers Executive,containers</p>
+          <p class="small text-white mb-2"><i class="bi bi-telephone me-1 text-primary"></i> +256 753032559</p>
+          <p class="small text-white"><i class="bi bi-envelope me-1 text-primary"></i> admin@palmersgroup.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 PALMERS GROUP. All rights reserved.
+        </div>
+        <div class="d-flex gap-3">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Printing & Services</a>
+          <a href="#">Credit Account Application</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out RFQ Drawer -->
+  <div class="rfq-drawer-overlay" id="rfq-drawer-overlay">
+    <div class="rfq-drawer">
+      <div class="rfq-drawer-header">
+        <h5 class="fw-bold text-dark mb-0 d-flex align-items-center gap-2">
+          <i class="bi bi-cart-check-fill text-primary"></i> Selected Packages (<span id="rfq-item-count">0 items</span>)
+        </h5>
+        <button class="btn-close" id="rfq-close-btn" aria-label="Close"></button>
+      </div>
+
+      <div class="rfq-drawer-body">
+        <div class="text-center py-5 text-muted" id="rfq-empty-message">
+          <i class="bi bi-cart-x fs-1 text-secondary mb-2"></i>
+          <h6 class="fw-bold text-dark">Your quote list is empty</h6>
+          <p class="small">Browse our services and stationery items above and click <strong>"+ Add to RFQ"</strong>.</p>
+        </div>
+
+        <div id="rfq-items-container">
+          <!-- Populated from JS -->
+        </div>
+      </div>
+
+      <div class="rfq-drawer-footer">
+        <div class="d-flex justify-content-between text-secondary small mb-2">
+          <span>Product package pricing:</span>
+          <span class="text-success fw-bold">Quoted in UGX</span>
+        </div>
+        <div class="d-flex justify-content-between text-dark fw-bold fs-5 mb-3 border-top pt-2">
+          <span>Price:</span>
+          <span id="rfq-quote-note">Confirmed in your quote</span>
+        </div>
+        <button class="btn btn-primary w-100 fw-bold py-2" id="btn-checkout-rfq">
+          Transfer Items to Email Form &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div class="modal fade" id="quick-view-modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg overflow-hidden" id="modal-body-content">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notice" id="toast-notice">
+    <i class="bi bi-check-circle-fill text-success fs-5"></i>
+    <span id="toast-message">Notification message</span>
+  </div>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!-- Custom Scripts -->
+  <script src="js/products-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
